@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>阿嬤的食譜</title>
+<meta name="description" content="我們家的阿嬤的食譜">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f6efe2">
+<meta property="og:title" content="阿嬤的食譜">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://xenia-huang.github.io/grandma-recipes/">
+<meta property="og:image" content="https://xenia-huang.github.io/grandma-recipes/media/IMG_2301.jpg">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍲</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="home">
+  <header class="top">
+    <h1>阿嬤的食譜</h1>
+    <p id="count"></p>
+  </header>
+  <div class="tools">
+    <input id="q" type="search" placeholder="找菜名或食材" aria-label="找菜名或食材" autocomplete="off" enterkeyhint="search">
+    <div id="pills" class="pills" role="group" aria-label="依日期篩選"></div>
+  </div>
+  <main>
+    <ul id="grid" class="grid"></ul>
+    <p id="none" class="none" hidden>找不到這道菜，換個字試試看。</p>
+    <details class="wish" open>
+      <summary>之後想學的菜</summary>
+      <ul id="wish"></ul>
+    </details>
+  </main>
+</div>
+<div id="recipe" class="recipe" role="dialog" aria-modal="true" aria-labelledby="r-name" tabindex="-1" hidden></div>
+<div id="box" class="box" role="dialog" aria-modal="true" aria-label="照片" tabindex="-1" hidden>
+  <div id="strip" class="strip"></div>
+  <span id="pos" class="pos" aria-live="polite"></span>
+  <button id="bx" class="bx" aria-label="關閉照片">✕</button>
+  <button id="bp" class="nav prev" aria-label="上一張">‹</button>
+  <button id="bn" class="nav next" aria-label="下一張">›</button>
+</div>
+<noscript>請開啟 JavaScript 才能看食譜。</noscript>
+<script src="app.js"></script>
+</body>
+</html>

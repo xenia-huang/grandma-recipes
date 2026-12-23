@@ -1,0 +1,1151 @@
+{
+ "title": "阿嬤的食譜",
+ "dishes": [
+  {
+   "slug": "lu-rou-fan",
+   "name": "魯肉飯",
+   "date": "2023-11-29",
+   "text": "三層肉（切細） 一斤半\n五香粉 胡椒粉 醬油 米酒 紅蔥酥 糖\n大火先炒過，不用加油或是一點\n小火加醬油 100ml 米酒兩瓢 胡椒粉 兩瓢 五香粉50塊硬幣大 糖5瓢小湯匙 手用一大把紅蔥酥（紅蔥頭炸過\n肉小火炒到上顏色\n加熱水 把肉淹到\n滾了以後轉到小鍋子繼續燉，蓋蓋子，小火燉一個小時",
+   "cover": "media/thumb/IMG_2234.jpg",
+   "photos": [
+    {
+     "src": "media/IMG_2231.jpg",
+     "thumb": "media/thumb/IMG_2231.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2023:11:29 10:14:00"
+    },
+    {
+     "src": "media/IMG_2233.jpg",
+     "thumb": "media/thumb/IMG_2233.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2023:11:29 11:01:58"
+    },
+    {
+     "src": "media/IMG_2232.jpg",
+     "thumb": "media/thumb/IMG_2232.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2023:11:29 11:03:04"
+    },
+    {
+     "src": "media/IMG_2234.jpg",
+     "thumb": "media/thumb/IMG_2234.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2023:11:29 11:34:56"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "slug": "bai-fan",
+   "name": "白飯",
+   "date": "2023-11-29",
+   "text": "2:2.5水",
+   "cover": null,
+   "photos": [],
+   "videos": []
+  },
+  {
+   "slug": "ding-xiang-yu-hua-sheng",
+   "name": "丁香魚花生",
+   "date": "2023-11-29",
+   "text": "大火加油\n大火炸小魚乾炸到酥，會有泡泡表示水氣會上來，火關小再撈起來，把油瀝乾\n小火，一樣的鍋子再把花生倒下去，花生炒到微有顏色\n蒜頭有就好\n辣椒一小條\n把油倒掉，小火加點油炒蒜 辣椒 醬油 糖兩小池\n把小魚倒下去炒再倒花生 都小火",
+   "cover": "media/thumb/IMG_2237.jpg",
+   "photos": [
+    {
+     "src": "media/IMG_2235.jpg",
+     "thumb": "media/thumb/IMG_2235.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2023:11:29 11:23:30"
+    },
+    {
+     "src": "media/IMG_2236.jpg",
+     "thumb": "media/thumb/IMG_2236.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2023:11:29 11:26:15"
+    },
+    {
+     "src": "media/IMG_2238.jpg",
+     "thumb": "media/thumb/IMG_2238.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2023:11:29 11:32:19"
+    },
+    {
+     "src": "media/IMG_2237.jpg",
+     "thumb": "media/thumb/IMG_2237.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2023:11:29 11:34:33"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "slug": "pai-gu-tang",
+   "name": "排骨湯",
+   "date": "2023-11-29",
+   "text": "酒家菜\n玉排排骨 8片大薑 5顆大番茄 1顆洋蔥 肉醬\n蕃茄切一塊塊 中間切掉\n先炒麻油炸薑有香味後，加洋蔥和肉，大火炒，再丟蕃茄炒\n加熱水淹過料\n大火滾了以後再開小火滾30分鐘後加肉醬\n調味 一小池鹽巴 一小池味素\n在滾一下20分鐘",
+   "cover": "media/thumb/IMG_2243.jpg",
+   "photos": [
+    {
+     "src": "media/IMG_2239.jpg",
+     "thumb": "media/thumb/IMG_2239.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2023:11:29 11:40:46"
+    },
+    {
+     "src": "media/IMG_2241.jpg",
+     "thumb": "media/thumb/IMG_2241.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2023:11:29 11:51:34"
+    },
+    {
+     "src": "media/IMG_2242.jpg",
+     "thumb": "media/thumb/IMG_2242.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2023:11:29 11:52:57"
+    },
+    {
+     "src": "media/IMG_2240.jpg",
+     "thumb": "media/thumb/IMG_2240.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2023:11:29 11:53:40"
+    },
+    {
+     "src": "media/IMG_2244.jpg",
+     "thumb": "media/thumb/IMG_2244.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2023:11:29 11:55:28"
+    },
+    {
+     "src": "media/IMG_2243.jpg",
+     "thumb": "media/thumb/IMG_2243.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2023:11:29 12:28:30"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "slug": "si-ji-dou",
+   "name": "乾扁四季豆",
+   "date": "2023-11-29",
+   "text": "四季豆要播頭尾\n大蒜一顆切蒜末\n油要熱大火先炸四季豆，大概5分鐘到軟一點，油拿掉留一點，炸蒜末，關小火加鹽巴兩搓和一搓味素（味精",
+   "cover": "media/thumb/IMG_2247.jpg",
+   "photos": [
+    {
+     "src": "media/IMG_2245.jpg",
+     "thumb": "media/thumb/IMG_2245.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2023:11:29 13:52:06"
+    },
+    {
+     "src": "media/IMG_2246.jpg",
+     "thumb": "media/thumb/IMG_2246.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2023:11:29 13:56:25"
+    },
+    {
+     "src": "media/IMG_2247.jpg",
+     "thumb": "media/thumb/IMG_2247.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2023:11:29 13:57:58"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "slug": "chao-qing-cai",
+   "name": "炒青菜",
+   "date": "2023-11-29",
+   "text": "油要夠",
+   "cover": null,
+   "photos": [],
+   "videos": []
+  },
+  {
+   "slug": "niu-rou-qing-cai",
+   "name": "牛肉炒青菜",
+   "date": "2023-12-07",
+   "text": "牛肉要醃半鹽 半味精 半蓋米酒\n抓一抓 再加2大匙沙茶 抓一抓\n太白粉兩小匙 抓一抓\n一蓋子的油 抓一抓（比較嫩\n菠菜洗乾淨 切一小指節\n爆蒜頭 炒牛肉一下就可以加菠菜\n全部都是大火\n差不多加半匙鹽 半匙味素",
+   "cover": "media/thumb/IMG_2251.jpg",
+   "photos": [
+    {
+     "src": "media/IMG_2248.jpg",
+     "thumb": "media/thumb/IMG_2248.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2023:12:07 15:17:46"
+    },
+    {
+     "src": "media/IMG_2249.jpg",
+     "thumb": "media/thumb/IMG_2249.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2023:12:07 16:46:00"
+    },
+    {
+     "src": "media/IMG_2250.jpg",
+     "thumb": "media/thumb/IMG_2250.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2023:12:07 16:46:15"
+    },
+    {
+     "src": "media/IMG_2251.jpg",
+     "thumb": "media/thumb/IMG_2251.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2023:12:07 16:48:55"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "slug": "qing-jiao-chao-rou",
+   "name": "青椒炒肉",
+   "date": "2023-12-07",
+   "text": "青椒切一大條魚\n半條紅蘿蔔切細條 加顏色\n邊肉 肉切細 \n都加一點醃肉 米酒 鹽 味素 醬油 太白粉 油 （才不會澀 抓一抓\n油炒蒜 牛肉一下 直接加青椒\n冷水半杯轉鍋子兩圈\n加半匙鹽 半匙味精\n大概炒一下熟了就可以起鍋\n都是大火",
+   "cover": "media/thumb/IMG_2253.jpg",
+   "photos": [
+    {
+     "src": "media/IMG_2253.jpg",
+     "thumb": "media/thumb/IMG_2253.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2023:12:07 15:30:30"
+    },
+    {
+     "src": "media/IMG_2252.jpg",
+     "thumb": "media/thumb/IMG_2252.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2023:12:07 16:40:40"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "slug": "wu-yu-biao",
+   "name": "烏魚膘炒蒜苗",
+   "date": "2023-12-07",
+   "text": "烏魚膘洗乾淨去血塊 切斜的\n蒜苗尾巴要撥掉 上面老掉的綠色部分也要去掉\n切薑 皮要去掉 切片再切絲\n橄欖油 大火加薑炒一下 直接加魚膘\n魚膘稍微變白就可以加蒜苗\n一匙鹽 半匙味素 兩瓢米酒 一票醬油\n可以再加一點涼水 \n一下就熟了",
+   "cover": "media/thumb/IMG_2255.jpg",
+   "photos": [
+    {
+     "src": "media/IMG_2254.jpg",
+     "thumb": "media/thumb/IMG_2254.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2023:12:07 15:43:49"
+    },
+    {
+     "src": "media/IMG_2255.jpg",
+     "thumb": "media/thumb/IMG_2255.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2023:12:07 16:36:00"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "slug": "lu-bai-cai",
+   "name": "魯白菜",
+   "date": "2023-12-07",
+   "text": "大白菜兩大顆去中間的頭，切大塊再洗兩次\n切一小條紅蘿蔔，切絲，為了加顏色漂亮\n蒜頭去皮 要一整顆，大概10 顆\n油要多一點 先下大蒜 炸到有一點顏色\n加大白菜下去 加鍋蓋悶一下\n兩匙鹽巴 一池味素\n炒到軟後換鍋子滷，也不用加水自然就有水\n蓋蓋子滷2.30分鐘，小火",
+   "cover": "media/thumb/IMG_2259.jpg",
+   "photos": [
+    {
+     "src": "media/IMG_2256.jpg",
+     "thumb": "media/thumb/IMG_2256.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2023:12:07 10:11:51"
+    },
+    {
+     "src": "media/IMG_2257.jpg",
+     "thumb": "media/thumb/IMG_2257.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2023:12:07 15:09:31"
+    },
+    {
+     "src": "media/IMG_2258.jpg",
+     "thumb": "media/thumb/IMG_2258.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2023:12:07 16:00:43"
+    },
+    {
+     "src": "media/IMG_2259.jpg",
+     "thumb": "media/thumb/IMG_2259.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2023:12:07 16:05:52"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "slug": "jian-yu",
+   "name": "煎魚",
+   "date": "2023-12-07",
+   "text": "土魠魚 洗魚，擦乾才能醃，擦乾後先米酒再鹽巴，抹鹽一小湯匙半薄薄的，一半蓋子米酒去腥味\n大火 橄欖油要和魚一樣多，油要熱才可以加魚\n中火 3分鐘翻面先上色\n3分鐘後再翻面，可以淋油在上面",
+   "cover": "media/thumb/IMG_2263.jpg",
+   "photos": [
+    {
+     "src": "media/IMG_2260.jpg",
+     "thumb": "media/thumb/IMG_2260.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2023:12:07 10:08:06"
+    },
+    {
+     "src": "media/IMG_2261.jpg",
+     "thumb": "media/thumb/IMG_2261.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2023:12:07 16:25:06"
+    },
+    {
+     "src": "media/IMG_2262.jpg",
+     "thumb": "media/thumb/IMG_2262.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2023:12:07 16:26:37"
+    },
+    {
+     "src": "media/IMG_2263.jpg",
+     "thumb": "media/thumb/IMG_2263.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2023:12:07 16:30:52"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "slug": "ma-you-ji",
+   "name": "麻油雞湯",
+   "date": "2023-12-07",
+   "text": "洗雞肉 兩隻雞腿肉大概一鍋 \n洗乾淨去血塊\n薑要切片 兩個碗的量多\n米酒2罐\n加胡麻油 炒薑 要鞭 炒到有一點乾乾\n加雞肉炒到外面快熟的黃色\n轉小火 加米酒才不會燒起來\n加兩罐米酒 燉都小火 蓋蓋子\n煮滾後再悶一下 加半小池鹽 半小匙味精，要雞肉都有米酒煮熟（差不多10分鐘\n另一鍋加2/3 罐米酒的熱開水\n都熟了以後再加到另一鍋 \n小火滾20分鐘",
+   "cover": "media/thumb/IMG_2268.jpg",
+   "photos": [
+    {
+     "src": "media/IMG_2242.jpg",
+     "thumb": "media/thumb/IMG_2242.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2023:11:29 11:52:57"
+    },
+    {
+     "src": "media/IMG_2265.jpg",
+     "thumb": "media/thumb/IMG_2265.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2023:12:07 16:08:05"
+    },
+    {
+     "src": "media/IMG_2266.jpg",
+     "thumb": "media/thumb/IMG_2266.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2023:12:07 16:09:44"
+    },
+    {
+     "src": "media/IMG_2267.jpg",
+     "thumb": "media/thumb/IMG_2267.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2023:12:07 16:17:31"
+    },
+    {
+     "src": "media/IMG_2268.jpg",
+     "thumb": "media/thumb/IMG_2268.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2023:12:07 16:22:22"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "slug": "qie-zi",
+   "name": "炸炒茄子",
+   "date": "2023-12-07",
+   "text": "切塊\n都大火加油再加茄子炸，炸到軟\n把油瀝掉剩一點\n撈起茄子\n小油小火煎大蒜，再倒回茄子\n轉大火加醬油膏和蔥和味素",
+   "cover": "media/thumb/IMG_2271.jpg",
+   "photos": [
+    {
+     "src": "media/IMG_2272.jpg",
+     "thumb": "media/thumb/IMG_2272.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2023:12:07 16:54:44"
+    },
+    {
+     "src": "media/IMG_2269.jpg",
+     "thumb": "media/thumb/IMG_2269.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2023:12:07 16:56:46"
+    },
+    {
+     "src": "media/IMG_2270.jpg",
+     "thumb": "media/thumb/IMG_2270.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2023:12:07 16:58:15"
+    },
+    {
+     "src": "media/IMG_2271.jpg",
+     "thumb": "media/thumb/IMG_2271.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2023:12:07 17:00:34"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "slug": "chao-fan",
+   "name": "炒飯",
+   "date": "2023-12-14",
+   "text": "白飯放冷也可以不一定要冰\n一碗白飯 1/3 洋蔥 2跟蔥 2片大白菜都切碎 蔥頭也可以 紅蘿蔔也可以 玉米（玉米是跟蛋炒） 要瀝乾\n一點油 先下雞蛋 在下菜 才要熟一點\n放半匙鹽巴 1/3味素 \n加飯 打一打 不粘鍋\n全大火\n一點點醬油掃鍋邊再趕快炒一炒\n\t⁃\t要肉的話 先下肉再放蛋 喇一喇 再下菜跟白飯\n\t⁃\t鮭魚要先煎熟再拿起來弄散，重新放油下魚再下蛋跟菜和調味，才放白飯和一點醬油",
+   "cover": null,
+   "photos": [],
+   "videos": []
+  },
+  {
+   "slug": "zha-pai-gu",
+   "name": "炸排骨",
+   "date": "2023-12-14",
+   "text": "豬大排骨 要帶骨 要拍過\n洗過水要瀝乾再醃\n六片排骨的量：一匙半鹽巴 半匙味素 白胡椒很多平均撒 兩匙糖 一大湯匙醬油 一大匙米酒 一顆蛋白（這樣比較嫩 蛋黃不要）\n至少放半小時再炸，其他放冷藏保鮮的，可以放一個禮拜\n沙拉油（炸東西用\n地瓜粉薄擦\n關小火丟下去 小火炸\n大概翻兩三次就可以",
+   "cover": null,
+   "photos": [],
+   "videos": []
+  },
+  {
+   "slug": "xiao-huang-gua",
+   "name": "小黃瓜（排骨飯付的 很細的",
+   "date": "2023-12-14",
+   "text": "醃前要先放在冰箱才會脆\n三條小黃瓜\n3匙半的糖 先醃20分鐘 等出水\n不用倒掉\n再加 2顆蒜頭 一根辣椒 都切碎\n一匙白醋 半匙鹽巴 醃半小時\n放隔天不好吃",
+   "cover": null,
+   "photos": [],
+   "videos": []
+  },
+  {
+   "slug": "jian-dan",
+   "name": "煎蛋",
+   "date": "2023-12-14",
+   "text": "半熟蛋：小火\n加油 加一點鹽巴再打蛋",
+   "cover": null,
+   "photos": [],
+   "videos": []
+  },
+  {
+   "slug": "luo-song-tang",
+   "name": "羅宋湯",
+   "date": "2023-12-28",
+   "text": "水開了，放牛肉，米酒一點，放薑片一片，蔥段幾隻，煮到油扶起來，肉換另一鍋煮\n放新的薑和蔥段，大火關蓋子滾後轉小火繼續煮大概一小時\n紅蘿蔔 馬鈴薯 洋蔥 蕃茄 都切大塊\n一小時後加一點米酒\n過30分後，再放剩下的料繼續煮\n兩大匙鹽巴、一大匙味精",
+   "cover": "media/thumb/IMG_2277.jpg",
+   "photos": [
+    {
+     "src": "media/IMG_2273.jpg",
+     "thumb": "media/thumb/IMG_2273.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2023:12:28 12:13:20"
+    },
+    {
+     "src": "media/IMG_2274.jpg",
+     "thumb": "media/thumb/IMG_2274.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2023:12:28 12:15:22"
+    },
+    {
+     "src": "media/IMG_2275.jpg",
+     "thumb": "media/thumb/IMG_2275.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2023:12:28 12:26:09"
+    },
+    {
+     "src": "media/IMG_2276.jpg",
+     "thumb": "media/thumb/IMG_2276.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2023:12:28 13:40:29"
+    },
+    {
+     "src": "media/IMG_2277.jpg",
+     "thumb": "media/thumb/IMG_2277.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2023:12:28 13:58:09"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "slug": "ga-li-ji",
+   "name": "咖哩雞",
+   "date": "2023-12-28",
+   "text": "無骨雞腿肉洗乾淨、油切掉\n先把雞骨頭燙熱水\n再放新的水滾20分鐘後，加料（馬鈴薯、紅蘿蔔）下去煮\n兩顆洋蔥切丁、4隻雞腿肉\n油加下去先炒洋蔥、加咖哩粉一包半，稍微炒，加雞肉炒到有點熟 小火 5分鐘後，另一鍋湯和料（有軟到熟）倒進去，再加咖哩塊兩大塊",
+   "cover": "media/thumb/IMG_2284.jpg",
+   "photos": [
+    {
+     "src": "media/IMG_2278.jpg",
+     "thumb": "media/thumb/IMG_2278.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2023:12:28 14:36:44"
+    },
+    {
+     "src": "media/IMG_2280.jpg",
+     "thumb": "media/thumb/IMG_2280.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2023:12:28 14:37:42"
+    },
+    {
+     "src": "media/IMG_2281.jpg",
+     "thumb": "media/thumb/IMG_2281.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2023:12:28 14:37:55"
+    },
+    {
+     "src": "media/IMG_2279.jpg",
+     "thumb": "media/thumb/IMG_2279.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2023:12:28 14:38:36"
+    },
+    {
+     "src": "media/IMG_2282.jpg",
+     "thumb": "media/thumb/IMG_2282.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2023:12:28 14:39:19"
+    },
+    {
+     "src": "media/IMG_2283.jpg",
+     "thumb": "media/thumb/IMG_2283.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2023:12:28 14:57:57"
+    },
+    {
+     "src": "media/IMG_2284.jpg",
+     "thumb": "media/thumb/IMG_2284.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2023:12:28 14:58:05"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "slug": "liang-ban-bo-cai",
+   "name": "涼拌菠菜",
+   "date": "2023-12-28",
+   "text": "水要開加一點油，先燙冬粉 2捆\n菠菜3把\n梗先燙拿起來用過濾水快冷卻\n用手擠乾\n加半匙鹽巴、半匙味素、半匙醬油、半匙黑醋\n手拉拉\n加白芝麻一平面、3小蒜頭切碎、黑麻油兩圈再拉拉、兩小匙辣油",
+   "cover": "media/thumb/IMG_2293.jpg",
+   "photos": [
+    {
+     "src": "media/IMG_2285.jpg",
+     "thumb": "media/thumb/IMG_2285.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2023:12:28 15:11:23"
+    },
+    {
+     "src": "media/IMG_2286.jpg",
+     "thumb": "media/thumb/IMG_2286.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2023:12:28 15:11:52"
+    },
+    {
+     "src": "media/IMG_2287.jpg",
+     "thumb": "media/thumb/IMG_2287.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2023:12:28 15:12:35"
+    },
+    {
+     "src": "media/IMG_2288.jpg",
+     "thumb": "media/thumb/IMG_2288.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2023:12:28 15:14:30"
+    },
+    {
+     "src": "media/IMG_2289.jpg",
+     "thumb": "media/thumb/IMG_2289.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2023:12:28 15:14:59"
+    },
+    {
+     "src": "media/IMG_2290.jpg",
+     "thumb": "media/thumb/IMG_2290.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2023:12:28 15:18:49"
+    },
+    {
+     "src": "media/IMG_2291.jpg",
+     "thumb": "media/thumb/IMG_2291.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2023:12:28 15:20:28"
+    },
+    {
+     "src": "media/IMG_2292.jpg",
+     "thumb": "media/thumb/IMG_2292.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2023:12:28 15:21:48"
+    },
+    {
+     "src": "media/IMG_2293.jpg",
+     "thumb": "media/thumb/IMG_2293.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2023:12:28 15:22:58"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "slug": "xian-yu-tang",
+   "name": "鮮魚湯",
+   "date": "2024-01-04",
+   "text": "野生石斑魚\n煮水滾後加細薑絲再滾後加洗好的魚滾2分鐘就好了\n加7分小匙鹽巴和米酒一蓋子和味素一點\n起鍋再放蔥末",
+   "cover": null,
+   "photos": [],
+   "videos": []
+  },
+  {
+   "slug": "lu-rou-lu-dan",
+   "name": "滷肉 滷蛋",
+   "date": "2024-01-04",
+   "text": "挑大的蛋\n選五花肉切塊滷肉\n先水煮雞蛋 藥方一匙鹽巴\n洗肉後先燙肉在用冷水沖\n大火下蒜頭下肉下去炒到金黃\n再放調料\n一碗半醬油\n一碗米酒\n四大匙冰糖\n一大湯匙豪油\n半湯匙的黑醋\n小火滷到肉上顏色\n四顆八角\n另一鍋煮白開水\n雞蛋煮好沖冷水 剝殼\n加燒開水到大鍋 加雞蛋\n小火滾2小時\n加水要加熱開水",
+   "cover": "media/thumb/IMG_2301.jpg",
+   "photos": [
+    {
+     "src": "media/IMG_2295.jpg",
+     "thumb": "media/thumb/IMG_2295.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2024:01:04 12:03:14"
+    },
+    {
+     "src": "media/IMG_2294.jpg",
+     "thumb": "media/thumb/IMG_2294.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2024:01:04 12:16:40"
+    },
+    {
+     "src": "media/IMG_2296.jpg",
+     "thumb": "media/thumb/IMG_2296.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2024:01:04 12:20:43"
+    },
+    {
+     "src": "media/IMG_2298.jpg",
+     "thumb": "media/thumb/IMG_2298.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2024:01:04 12:21:48"
+    },
+    {
+     "src": "media/IMG_2297.jpg",
+     "thumb": "media/thumb/IMG_2297.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2024:01:04 12:23:14"
+    },
+    {
+     "src": "media/IMG_2299.jpg",
+     "thumb": "media/thumb/IMG_2299.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2024:01:04 12:24:13"
+    },
+    {
+     "src": "media/IMG_2300.jpg",
+     "thumb": "media/thumb/IMG_2300.jpg",
+     "w": 787,
+     "h": 1400,
+     "taken": "2024:01:04 12:27:15"
+    },
+    {
+     "src": "media/IMG_2301.jpg",
+     "thumb": "media/thumb/IMG_2301.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2024:01:04 12:42:06"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "slug": "shan-tong-hao",
+   "name": "炒山茼蒿",
+   "date": "2024-01-04",
+   "text": "大火炒鍋滾開水 放油一勺 葵花油\n下去燙一下就起來\n再放鹽巴 橄欖油 ",
+   "cover": null,
+   "photos": [],
+   "videos": []
+  },
+  {
+   "slug": "shui-jiao",
+   "name": "豬肉高麗菜水餃",
+   "date": "2024-01-11",
+   "text": "後腿肉+板油 攪碎機絞碎\n高麗菜一大顆切碎 2大匙鹽巴醃20分鐘後把水擠乾 再加半匙鹽和味素\n薑、蔥切末和肉加一起\n肉加一匙鹽 一匙味素 香油一匙喇一喇",
+   "cover": "media/thumb/IMG_2307.jpg",
+   "photos": [
+    {
+     "src": "media/IMG_2302.jpg",
+     "thumb": "media/thumb/IMG_2302.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2024:01:11 10:06:28"
+    },
+    {
+     "src": "media/IMG_2303.jpg",
+     "thumb": "media/thumb/IMG_2303.jpg",
+     "w": 1400,
+     "h": 1050,
+     "taken": "2024:01:11 11:34:51"
+    },
+    {
+     "src": "media/IMG_2305.jpg",
+     "thumb": "media/thumb/IMG_2305.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2024:01:11 11:44:32"
+    },
+    {
+     "src": "media/IMG_2304.jpg",
+     "thumb": "media/thumb/IMG_2304.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2024:01:11 12:07:48"
+    },
+    {
+     "src": "media/IMG_2306.jpg",
+     "thumb": "media/thumb/IMG_2306.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2024:01:11 12:29:28"
+    },
+    {
+     "src": "media/IMG_2307.jpg",
+     "thumb": "media/thumb/IMG_2307.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2024:01:11 12:46:19"
+    },
+    {
+     "src": "media/IMG_2308.jpg",
+     "thumb": "media/thumb/IMG_2308.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2024:01:11 14:01:06"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "slug": "guo-tie",
+   "name": "鍋貼",
+   "date": "2024-01-11",
+   "text": "和水餃一樣的餡料，只是要拉長\n先下油，放鍋貼，混合麵粉和太白粉各兩大匙加水，加到平底鍋",
+   "cover": "media/thumb/IMG_2308.jpg",
+   "photos": [
+    {
+     "src": "media/IMG_2308.jpg",
+     "thumb": "media/thumb/IMG_2308.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2024:01:11 14:01:06"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "slug": "pao-cai",
+   "name": "泡菜",
+   "date": "2024-01-11",
+   "text": "煮白開水4罐白醋的量滾了後加10兩的糖、一大罐白醋600毫升、薑切片7.8片、辣椒3顆，放涼後\n一大顆高麗菜洗好加一點點鹽\n湯放涼後掉進高麗菜醃至少三天\n可放冰箱或不放",
+   "cover": "media/thumb/IMG_2303.jpg",
+   "photos": [
+    {
+     "src": "media/IMG_2303.jpg",
+     "thumb": "media/thumb/IMG_2303.jpg",
+     "w": 1400,
+     "h": 1050,
+     "taken": "2024:01:11 11:34:51"
+    },
+    {
+     "src": "media/IMG_2309.jpg",
+     "thumb": "media/thumb/IMG_2309.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2024:01:11 14:23:15"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "slug": "lu-ku-gua",
+   "name": "魯苦瓜",
+   "date": "2024-01-11",
+   "text": "切大塊\n都大火先爆香蒜 薑\n一點米酒 醬油\n加冷水 淹過繼續煮\n兩大匙豆始\n三匙紅糖\n蓋蓋子滾了轉小火30分鐘",
+   "cover": "media/thumb/IMG_2313.jpg",
+   "photos": [
+    {
+     "src": "media/IMG_2311.jpg",
+     "thumb": "media/thumb/IMG_2311.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2024:01:11 14:50:50"
+    },
+    {
+     "src": "media/IMG_2312.jpg",
+     "thumb": "media/thumb/IMG_2312.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2024:01:11 14:51:42"
+    },
+    {
+     "src": "media/IMG_2313.jpg",
+     "thumb": "media/thumb/IMG_2313.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2024:01:11 14:58:57"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "slug": "yu-mi-nong-tang",
+   "name": "玉米濃湯",
+   "date": "2024-01-11",
+   "text": "一點油小火炒洋蔥末一顆 炒到微透明\n加一罐玉米罐頭水不要 丟下去炒\n兩顆馬鈴薯尼加水丟下去\n一匙半鹽 兩匙糖\n後面又加奶油半條\n👋 覺得需要改",
+   "cover": "media/thumb/IMG_2317.jpg",
+   "photos": [
+    {
+     "src": "media/IMG_2314.jpg",
+     "thumb": "media/thumb/IMG_2314.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2024:01:11 15:16:19"
+    },
+    {
+     "src": "media/IMG_2316.jpg",
+     "thumb": "media/thumb/IMG_2316.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2024:01:11 15:18:48"
+    },
+    {
+     "src": "media/IMG_2315.jpg",
+     "thumb": "media/thumb/IMG_2315.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2024:01:11 15:19:07"
+    },
+    {
+     "src": "media/IMG_2317.jpg",
+     "thumb": "media/thumb/IMG_2317.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2024:01:11 15:20:03"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "slug": "chao-sun-zi",
+   "name": "炒筍子",
+   "date": "2024-04-03",
+   "text": "洗筍子，撕成絲狀，大火開水煮開15分鐘",
+   "cover": "media/thumb/IMG_2318.jpg",
+   "photos": [
+    {
+     "src": "media/IMG_2318.jpg",
+     "thumb": "media/thumb/IMG_2318.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2024:04:03 12:55:05"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "slug": "xia-zi-lu-sun",
+   "name": "蝦子炒蘆筍",
+   "date": "2024-04-03",
+   "text": "蝦子去殼切一半，放半池鹽巴、味素半池，米酒半瓶蓋，抓一抓",
+   "cover": "media/thumb/IMG_2320.jpg",
+   "photos": [
+    {
+     "src": "media/IMG_2319.jpg",
+     "thumb": "media/thumb/IMG_2319.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2024:04:03 12:55:33"
+    },
+    {
+     "src": "media/IMG_2320.jpg",
+     "thumb": "media/thumb/IMG_2320.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2024:04:03 12:55:37"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "slug": "zha-pai-gu-2",
+   "name": "炸排骨",
+   "date": "2024-04-03",
+   "text": "排骨洗乾淨，可以用麵粉洗，加鹽巴1池半、味素一點、醬油一大湯匙、米酒一大湯匙、醋半大湯匙，繳一繳、加白胡椒粉2小湯匙、五香粉2小池，醃到隔天\n果地瓜粉，小火油炸",
+   "cover": "media/thumb/IMG_2321.jpg",
+   "photos": [
+    {
+     "src": "media/IMG_2321.jpg",
+     "thumb": "media/thumb/IMG_2321.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2024:04:03 13:10:17"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "slug": "tang-cu-pai-gu",
+   "name": "糖醋排骨",
+   "date": "2024-04-03",
+   "text": "鳳梨罐頭、番茄醬、番茄炒一炒淋上去變糖醋醬\n先炒鳳梨罐頭，水一起炒，再放排骨下去炒，1/4番茄醬、半池塘",
+   "cover": "media/thumb/IMG_2322.jpg",
+   "photos": [
+    {
+     "src": "media/IMG_2322.jpg",
+     "thumb": "media/thumb/IMG_2322.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2024:04:04 17:31:25"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "slug": "zui-ji",
+   "name": "醉雞",
+   "date": "2024-04-03",
+   "text": "買雞腿肉2大片，切小骨頭不要\n鋪平擦乾，鹽巴抹兩次手、枸杞加多少都可以，捲起來用繩子綁\n當歸、奇隻一點、薑五片、蔥兩隻\n米酒醃過一半，用電鍋蒸的蒸兩杯半的水，蒸好湯不用倒，把菜撈起來，加2/3的紹興酒，放涼，冰冰箱放個2.3天就可以吃",
+   "cover": "media/thumb/IMG_2329.jpg",
+   "photos": [
+    {
+     "src": "media/IMG_2323.jpg",
+     "thumb": "media/thumb/IMG_2323.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2024:04:03 13:19:28"
+    },
+    {
+     "src": "media/IMG_2325.jpg",
+     "thumb": "media/thumb/IMG_2325.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2024:04:03 13:21:19"
+    },
+    {
+     "src": "media/IMG_2324.jpg",
+     "thumb": "media/thumb/IMG_2324.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2024:04:03 13:21:23"
+    },
+    {
+     "src": "media/IMG_2326.jpg",
+     "thumb": "media/thumb/IMG_2326.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2024:04:03 13:22:11"
+    },
+    {
+     "src": "media/IMG_2327.jpg",
+     "thumb": "media/thumb/IMG_2327.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2024:04:03 13:24:24"
+    },
+    {
+     "src": "media/IMG_2328.jpg",
+     "thumb": "media/thumb/IMG_2328.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2024:04:03 13:27:55"
+    },
+    {
+     "src": "media/IMG_2330.jpg",
+     "thumb": "media/thumb/IMG_2330.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2024:04:03 13:28:43"
+    },
+    {
+     "src": "media/IMG_2329.jpg",
+     "thumb": "media/thumb/IMG_2329.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2024:04:03 14:24:18"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "slug": "mei-jiu",
+   "name": "梅酒",
+   "date": "2024-04-03",
+   "text": "梅子要選青綠色的，黃色過熟會比較酸，先洗乾淨，剃掉上面的黑色地頭，再用鹽巴搓一搓再洗一次，就可以曬太陽，要乾，曬到熱熱的後拿進來用電風扇吹涼",
+   "cover": "media/thumb/IMG_2334.jpg",
+   "photos": [
+    {
+     "src": "media/IMG_2331.jpg",
+     "thumb": "media/thumb/IMG_2331.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2024:04:03 11:30:57"
+    },
+    {
+     "src": "media/IMG_2333.jpg",
+     "thumb": "media/thumb/IMG_2333.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2024:04:03 12:00:13"
+    },
+    {
+     "src": "media/IMG_2332.jpg",
+     "thumb": "media/thumb/IMG_2332.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2024:04:03 12:02:43"
+    },
+    {
+     "src": "media/IMG_2334.jpg",
+     "thumb": "media/thumb/IMG_2334.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2024:04:03 12:10:49"
+    },
+    {
+     "src": "media/IMG_2335.jpg",
+     "thumb": "media/thumb/IMG_2335.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2024:04:03 13:38:27"
+    },
+    {
+     "src": "media/IMG_2336.jpg",
+     "thumb": "media/thumb/IMG_2336.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2024:04:03 13:39:39"
+    }
+   ],
+   "videos": [
+    {
+     "src": "media/mei-jiu-video.mp4",
+     "poster": "media/mei-jiu-video.jpg"
+    }
+   ]
+  },
+  {
+   "slug": "da-huang-gua",
+   "name": "清炒大黃瓜",
+   "date": "2024-04-03",
+   "text": "大黃瓜要去皮、挖掉中間的籽，加油下去炒，再加一點水，加枸杞、鹽巴，蓋蓋子燜煮一下",
+   "cover": "media/thumb/IMG_2337.jpg",
+   "photos": [
+    {
+     "src": "media/IMG_2337.jpg",
+     "thumb": "media/thumb/IMG_2337.jpg",
+     "w": 1050,
+     "h": 1400,
+     "taken": "2024:04:04 18:34:10"
+    }
+   ],
+   "videos": []
+  }
+ ],
+ "wishlist": [
+  "香菇豆苗",
+  "麻油豬血糕",
+  "炒菠菜 不會澀",
+  "炒牛肉河粉",
+  "咖喱🐮",
+  "醉雞",
+  "紅蔥酥炒蛋",
+  "滷排骨",
+  "肉燥飯",
+  "滷豬腳",
+  "控肉飯",
+  "牛肉麵",
+  "羅頌湯",
+  "炸雞捲",
+  "炸蚵仔酥",
+  "紅燒肉（挑肉 果粉",
+  "石頭火鍋",
+  "火鍋肉片 怎麼樣不會柴",
+  "肉鬆",
+  "一蘭拉麵",
+  "糖醋魚",
+  "炒蛤蜊",
+  "金沙豆腐",
+  "三杯雞",
+  "三杯中卷",
+  "蕃茄炒蛋",
+  "蛋酥高麗菜",
+  "釀烏梅酒 ",
+  "五味醬",
+  "山葵芥末章魚",
+  "炒水蓮",
+  "問阿公 賣水果 怎麼賣完",
+  "耗油中卷",
+  "三杯中卷",
+  "三杯雞",
+  "蒜頭雞腿湯",
+  "去牛肉牛腱方法",
+  "柚子酒",
+  "米酒",
+  "紹興酒",
+  "冷筍"
+ ]
+}
